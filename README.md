@@ -145,6 +145,6 @@ Because Sudan does not have predefined utility tariffs in the default PV*SOL dat
 
 ## 📂 Repository Structure & Downloads
 
-* 📄 **[Download Full PV*SOL Project Report (PDF)](files/School_Rooftop_Solar_PV_System_Report.pdf)**
+* 📄 **[School_Rooftop_Solar_PV_System(PDF)](https://github.com/HassanHatem7/school-rooftop-pv-system/blob/3dfeb6b9099ee1a55a6b85209672b020c6f1d743/files/School_Rooftop_Solar_PV_System.pdf)**
 * 🖼️ **`media/`** — 3D layout screenshots, string layouts, energy flow, and financial charts.
 * 📁 **`files/`** — Exported PDF report and PV*SOL project files.
