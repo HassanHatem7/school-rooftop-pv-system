@@ -11,12 +11,6 @@ This repository documents the complete engineering design, 3D modeling, shading 
 
 Developed using **PV*SOL Premium 2027 (R2)** with high-resolution **1-minute time-step simulation**, the system is engineered to maximize rooftop utilization around structural obstacles, cover the majority of the school's daytime electrical demand, and remain **battery-ready (BESS)** for future energy storage integration.
 
-* **Author:** Hassan Hatem Mohamedelamin Hassan
-* **Course:** E2E4093(1) – Renewable Energy Systems (Fall 2026–2027)
-* **Institution:** Karabük University — Department of Electrical and Electronics Engineering (English)
-* **Supervisor:** Dr. Öğr. Üyesi Yunus Emre Karasu
-* **Project Presentation Video:** *[Add your YouTube or Google Drive video link here]*
-
 ![Project Overview Summary](media/project-overview-summary.png)
 
 ---
