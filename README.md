@@ -17,6 +17,8 @@ Developed using **PV*SOL Premium 2027 (R2)** with high-resolution **1-minute tim
 * **Supervisor:** Dr. Öğr. Üyesi Yunus Emre Karasu
 * **Project Presentation Video:** *[Add your YouTube or Google Drive video link here]*
 
+![Project Overview Summary](media/project-overview-summary.png)
+
 ---
 
 ## 🏗️ System Architecture & Design Parameters
@@ -49,7 +51,7 @@ The school consists of two distinct buildings connected by a walkway. All roofto
 * **DC/AC Sizing Ratio:** `129.6%` (`1.296`)
 * **Cable Losses:** `2.00%` total estimated DC/AC loss (conservative allowance for dual-building cable runs in a hot climate)
 
-![3D Layout Overview](media/01-3d-layout-overview.png)
+![3D Layout Overview](media/3d-model-south-view.png)
 
 ---
 
@@ -71,13 +73,14 @@ The school consists of two distinct buildings connected by a walkway. All roofto
 ### Visual Outputs
 
 #### String & Inverter Configuration
-![String Configuration](media/04-string-configuration.png)
+![Module Configuration - System 1](media/module-configuration-system-1.png)
+![Module Configuration - System 2](media/module-configuration-system-2.png)
 
 #### Annual Energy Flow
-![Energy Flow Diagram](media/05-energy-flow.png)
+![Energy Flow Diagram](media/results-energy-flow-graph.png)
 
 #### Monthly Production vs. Consumption
-![Monthly Production](media/06-monthly-production.png)
+![Monthly Production](media/results-production-forecast-with-consumption.png)
 
 ---
 
@@ -98,7 +101,42 @@ Because Sudan does not have predefined utility tariffs in the default PV*SOL dat
 | **Internal Rate of Return (IRR)** | **`20.86%`** |
 | **Accrued Cash Flow (25-Year Cash Balance)** | **`$389,329.25`** |
 
-![Financial Cash Flow](media/07-financial-cashflow.png)
+![Financial Cash Flow](media/financial-cash-flow-table.png)
+
+---
+
+## 🖼️ Additional Simulation & Design Screenshots
+
+<details>
+<summary><b>Click to view all additional 3D views, load profiles, string plans, and energy balance charts</b></summary>
+
+### 3D Model Views & Roof Plans
+![3D Model Southwest View](media/3d-model-southwest-view.png)
+![3D Model Northwest View](media/3d-model-northwest-view.png)
+![Roof Surface 02 Dimensioned Plan](media/roof-surface-02-dimensioned-plan.png)
+
+### String Plans & Shading Simulation
+![String Plan Surface 01](media/string-plan-surface-01.png)
+![String Plan Surface 02](media/string-plan-surface-02.png)
+![Shading Losses Simulation Progress](media/shading-losses-simulation-progress.png)
+
+### Load Profile & Monthly Consumption
+![Monthly Energy Consumption](media/monthly-energy-consumption.png)
+![School Load Profile Winter Weekday 1](media/school-load-profile-winter-weekday-1.png)
+![School Load Profile Winter Weekday 2](media/school-load-profile-winter-weekday-2.png)
+
+### Detailed Yield, Coverage & Energy Balance
+![Cumulative Energy Generation](media/results-cumulative-energy-generation.png)
+![Use of PV Energy](media/results-use-of-pv-energy.png)
+![Coverage of Consumption](media/results-coverage-of-consumption.png)
+![Production Forecast with Consumption 2](media/results-production-forecast-with-consumption-2.png)
+![Energy Balance Sankey Diagram](media/energy-balance-sankey-diagram.png)
+![PV System Energy Balance](media/pv-system-energy-balance.png)
+![Energy Balance Irradiance](media/energy-balance-irradiance.png)
+![Energy Balance Configuration](media/energy-balance-configuration.png)
+![Energy Balance Inverters](media/energy-balance-inverters.png)
+
+</details>
 
 ---
 
